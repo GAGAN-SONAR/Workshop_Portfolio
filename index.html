@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title>Gagan G Sonar | B.E. Computer Science &amp; Aspiring Full Stack Developer</title>
+  <meta name="description" content="Personal portfolio of Gagan G Sonar — Computer Science Engineering undergraduate at R L Jalappa Institute of Technology, aspiring Full Stack Developer, and future Startup Founder.">
+  <meta name="keywords" content="Gagan G Sonar, Portfolio, Full Stack Developer, Computer Science Engineering, Java, Doddaballapur, R L Jalappa Institute of Technology">
+  <meta name="author" content="Gagan G Sonar">
+  <meta name="theme-color" content="#060913">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gagan G Sonar | Aspiring Full Stack Developer">
+  <meta property="og:description" content="B.E. Computer Science undergraduate passionate about coding, full-stack development, hackathons, and building real-world solutions.">
+  <meta property="og:image" content="assets/images/profile.jpeg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="90" tabindex="0">
+
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Background Ambient Glows -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg glass-nav" id="mainNavbar" aria-label="Primary Navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#hero">
+          <span class="brand-mark" aria-hidden="true">GS</span>
+          <span class="brand-text">Gagan<span class="text-gradient">.dev</span></span>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <button
+            type="button"
+            class="btn btn-icon theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle light or dark theme"
+            title="Switch theme">
+            <i class="bi bi-sun-fill" id="themeIcon"></i>
+          </button>
+
+          <a href="#contact" class="btn btn-primary btn-sm d-none d-sm-inline-flex align-items-center gap-1 px-3 rounded-pill">
+            <span>Let's Talk</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+          <button
+            class="navbar-toggler border-0 shadow-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarContent"
+            aria-controls="navbarContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation menu">
+            <i class="bi bi-list fs-2"></i>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2" id="navbarContent">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Journey</a></li>
+            <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero-section d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7 hero-copy">
+            <div class="status-pill reveal-up">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>B.E. CSE Undergraduate &bull; Open to Internships &amp; Hackathons</span>
+            </div>
+
+            <h1 class="hero-title reveal-up" style="--delay: 80ms;">
+              Hi, I'm <span class="text-gradient">Gagan G Sonar</span>
+            </h1>
+
+            <p class="hero-subtitle reveal-up" style="--delay: 140ms;">
+              Aspiring <span class="typing-accent" id="heroRoleText">Full Stack Developer</span>
+              <span class="cursor-blink" aria-hidden="true">|</span>
+            </p>
+
+            <p class="hero-description reveal-up" style="--delay: 200ms;">
+              3rd-year Computer Science Engineering student at <strong>R L Jalappa Institute of Technology</strong>, Doddaballapur. I love learning independently beyond academics, sharpening coding logic, and building full-stack projects with a long-term goal of becoming a <strong>Startup Founder</strong> who solves real-world problems.
+            </p>
+
+            <div class="hero-actions d-flex flex-wrap gap-3 mt-4 reveal-up" style="--delay: 260ms;">
+              <a href="#projects" class="btn btn-primary btn-glow px-4 py-2.5 rounded-pill d-inline-flex align-items-center gap-2">
+                <i class="bi bi-grid-1x2-fill"></i>
+                <span>View Projects</span>
+              </a>
+              <a href="assets/resume/resume.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline-accent px-4 py-2.5 rounded-pill d-inline-flex align-items-center gap-2">
+                <i class="bi bi-file-earmark-arrow-down"></i>
+                <span>Download Resume</span>
+              </a>
+              <a href="#contact" class="btn btn-ghost px-4 py-2.5 rounded-pill d-inline-flex align-items-center gap-2">
+                <i class="bi bi-send"></i>
+                <span>Contact Me</span>
+              </a>
+            </div>
+
+            <div class="hero-meta d-flex flex-wrap align-items-center gap-4 mt-4 pt-2 reveal-up" style="--delay: 320ms;">
+              <div class="social-links d-flex align-items-center gap-2">
+                <a href="https://www.linkedin.com/in/gagan-g-sonar-3985bb451/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn Profile" title="LinkedIn">
+                  <i class="bi bi-linkedin"></i>
+                </a>
+                <a href="https://github.com/GAGAN-SONAR" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub Profile" title="GitHub">
+                  <i class="bi bi-github"></i>
+                </a>
+                <a href="mailto:gsonargagan@gmail.com" class="social-btn" aria-label="Send Email" title="Email">
+                  <i class="bi bi-envelope-fill"></i>
+                </a>
+                <button type="button" class="btn btn-sm btn-copy-email d-inline-flex align-items-center gap-2 ms-1" data-copy-email="gsonargagan@gmail.com">
+                  <i class="bi bi-clipboard"></i>
+                  <span>gsonargagan@gmail.com</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5 text-center reveal-up" style="--delay: 180ms;">
+            <div class="hero-visual-wrapper mx-auto">
+              <div class="hero-card glass-card p-3">
+                <img
+                  src="assets/images/profile.jpeg"
+                  alt="Gagan G Sonar portrait photograph"
+                  class="img-fluid rounded-4 hero-avatar"
+                  width="400"
+                  height="400">
+              </div>
+
+              <div class="floating-badge badge-top glass-card">
+                <i class="bi bi-code-slash text-cyan"></i>
+                <div>
+                  <span class="badge-label">Primary Focus</span>
+                  <strong class="badge-value">Full-Stack &amp; Java</strong>
+                </div>
+              </div>
+
+              <div class="floating-badge badge-bottom glass-card">
+                <i class="bi bi-geo-alt-fill text-purple"></i>
+                <div>
+                  <span class="badge-label">Based In</span>
+                  <strong class="badge-value">Doddaballapur, IN</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section-pad">
+      <div class="container">
+        <div class="section-header text-center mx-auto reveal-up">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Curious Learner. <span class="text-gradient">Future Builder.</span></h2>
+          <p class="section-subtitle">
+            Combining Computer Science fundamentals with self-directed full-stack exploration and entrepreneurial drive.
+          </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch mt-2">
+          <div class="col-lg-7 reveal-up">
+            <div class="glass-card p-4 p-md-5 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="h4 fw-bold mb-3 d-flex align-items-center gap-2">
+                  <i class="bi bi-person-workspace text-cyan"></i>
+                  <span>My Story &amp; Mindset</span>
+                </h3>
+                <p class="text-muted-custom mb-3">
+                  I am currently pursuing my 3rd year of Bachelor of Engineering in Computer Science at <strong>R L Jalappa Institute of Technology, Doddaballapur</strong>. Beyond classroom coursework, I enjoy teaching myself new technical concepts and experimenting with how modern software works end to end.
+                </p>
+                <p class="text-muted-custom mb-3">
+                  During my 2nd year, I began exploring coding independently—starting with Java basics and Full-Stack Development foundations. Today, I'm focused on strengthening my coding logic, working on practical projects, participating in workshops, and preparing for hackathons to gain real-world experience.
+                </p>
+                <p class="text-muted-custom mb-0">
+                  Long-term, I aspire to become a <strong>Startup Founder</strong> and build products that solve real-world problems. Outside of tech, I enjoy playing <strong>chess</strong> (winning twice in school-level competitions), <strong>sketching and drawing</strong>, and playing competitive e-sports like Free Fire.
+                </p>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2 mt-4 pt-3 border-top border-subtle">
+                <span class="interest-chip"><i class="bi bi-lightbulb"></i> Startup Mindset</span>
+                <span class="interest-chip"><i class="bi bi-trophy"></i> Chess Strategist</span>
+                <span class="interest-chip"><i class="bi bi-pencil"></i> Sketching &amp; Drawing</span>
+                <span class="interest-chip"><i class="bi bi-controller"></i> Strategic E-Sports</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5 reveal-up" style="--delay: 120ms;">
+            <div class="row g-3 h-100">
+              <div class="col-sm-6 col-lg-12">
+                <div class="glass-card p-4 h-100 highlight-stat-card">
+                  <div class="d-flex align-items-start gap-3">
+                    <div class="icon-box icon-cyan"><i class="bi bi-mortarboard-fill"></i></div>
+                    <div>
+                      <span class="stat-label">Academic Track</span>
+                      <h4 class="h5 fw-bold mb-1">B.E. Computer Science</h4>
+                      <p class="small text-muted-custom mb-0">2024 – 2028 &bull; R L Jalappa Institute of Technology</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-lg-12">
+                <div class="glass-card p-4 h-100 highlight-stat-card">
+                  <div class="d-flex align-items-start gap-3">
+                    <div class="icon-box icon-blue"><i class="bi bi-layers-fill"></i></div>
+                    <div>
+                      <span class="stat-label">Technical Focus</span>
+                      <h4 class="h5 fw-bold mb-1">Full-Stack &amp; Java</h4>
+                      <p class="small text-muted-custom mb-0">Building web foundations, logic &amp; hands-on GitHub work</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12">
+                <div class="glass-card p-4 h-100 highlight-stat-card">
+                  <div class="d-flex align-items-start gap-3">
+                    <div class="icon-box icon-purple"><i class="bi bi-rocket-takeoff-fill"></i></div>
+                    <div>
+                      <span class="stat-label">Long-Term Goal</span>
+                      <h4 class="h5 fw-bold mb-1">Startup Founder</h4>
+                      <p class="small text-muted-custom mb-0">Turning ideas into impactful, real-world software solutions</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section-pad">
+      <div class="container">
+        <div class="section-header text-center mx-auto reveal-up">
+          <span class="section-eyebrow">Technical Skills</span>
+          <h2 class="section-title">Foundations &amp; <span class="text-gradient">Growing Stack</span></h2>
+          <p class="section-subtitle">
+            Skills grounded directly in my verified profile, coursework, and hands-on workshop experience.
+          </p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <!-- Programming Languages -->
+          <div class="col-md-6 col-lg-4 reveal-up">
+            <article class="glass-card skill-card p-4 h-100">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <div class="icon-box icon-cyan"><i class="bi bi-braces"></i></div>
+                <span class="skill-stage-badge">Verified Core</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Programming Languages</h3>
+              <p class="small text-muted-custom mb-3">
+                Building core programming fundamentals, syntax mastery, and structured problem-solving logic.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-pill"><i class="bi bi-cup-hot"></i> Java</span>
+                <span class="tech-pill"><i class="bi bi-terminal"></i> Java Basics</span>
+                <span class="tech-pill"><i class="bi bi-diagram-3"></i> Coding Logic</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Full-Stack Development -->
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay: 80ms;">
+            <article class="glass-card skill-card p-4 h-100">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <div class="icon-box icon-blue"><i class="bi bi-window-stack"></i></div>
+                <span class="skill-stage-badge">Actively Building</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Full-Stack &amp; Web Foundations</h3>
+              <p class="small text-muted-custom mb-3">
+                Exploring frontend structure, responsive styling, and end-to-end web development workflows.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-pill"><i class="bi bi-layers"></i> Full-Stack Development</span>
+                <span class="tech-pill"><i class="bi bi-filetype-html"></i> HTML5</span>
+                <span class="tech-pill"><i class="bi bi-filetype-css"></i> CSS3</span>
+                <span class="tech-pill"><i class="bi bi-bootstrap"></i> Bootstrap 5</span>
+                <span class="tech-pill"><i class="bi bi-filetype-js"></i> Vanilla JS</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Developer Tools & Exploration -->
+          <div class="col-md-12 col-lg-4 reveal-up" style="--delay: 160ms;">
+            <article class="glass-card skill-card p-4 h-100">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <div class="icon-box icon-purple"><i class="bi bi-tools"></i></div>
+                <span class="skill-stage-badge">Workflow &amp; Growth</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Tools &amp; Continuous Learning</h3>
+              <p class="small text-muted-custom mb-3">
+                Version control habits, collaborative workshops, and hackathon readiness.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-pill"><i class="bi bi-git"></i> Git &amp; GitHub</span>
+                <span class="tech-pill"><i class="bi bi-code-square"></i> Workshop Practice</span>
+                <span class="tech-pill"><i class="bi bi-lightning-charge"></i> Rapid Self-Learning</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED PROJECTS SECTION -->
+    <section id="projects" class="section-pad">
+      <div class="container">
+        <div class="section-header text-center mx-auto reveal-up">
+          <span class="section-eyebrow">Featured Projects</span>
+          <h2 class="section-title">Workshops, Builds &amp; <span class="text-gradient">Experiments</span></h2>
+          <p class="section-subtitle">
+            Verified repositories and active builds from my GitHub and full-stack learning journey.
+          </p>
+        </div>
+
+        <!-- Project Filters -->
+        <div class="d-flex flex-wrap justify-content-center gap-2 mt-4 mb-5 reveal-up" role="group" aria-label="Filter projects by category">
+          <button type="button" class="btn filter-btn active" data-filter="all">All Projects</button>
+          <button type="button" class="btn filter-btn" data-filter="fullstack">Full-Stack</button>
+          <button type="button" class="btn filter-btn" data-filter="frontend">Frontend</button>
+          <button type="button" class="btn filter-btn" data-filter="in-progress">In Progress</button>
+        </div>
+
+        <div class="row g-4" id="projectsGrid">
+          <!-- Project 1: GitHub Workshop -->
+          <div class="col-md-6 col-lg-4 project-item reveal-up" data-category="fullstack">
+            <article class="glass-card project-card h-100 d-flex flex-column">
+              <div class="project-thumb">
+                <img src="assets/images/project-workshop.svg" alt="Full Stack Development Workshop repository preview" class="img-fluid" loading="lazy">
+                <span class="project-badge badge-verified">GitHub Repo</span>
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <h3 class="h5 fw-bold mb-2">Full Stack Development Workshop</h3>
+                <p class="small text-muted-custom mb-3 flex-grow-1">
+                  Repository from a 3-day Full Stack Development workshop documenting hands-on full-stack concepts, setup, and foundational practice.
+                </p>
+                <div class="d-flex flex-wrap gap-1 mb-3">
+                  <span class="mini-tag">Full-Stack</span>
+                  <span class="mini-tag">GitHub</span>
+                  <span class="mini-tag">3-Day Workshop</span>
+                </div>
+                <div class="d-flex flex-wrap gap-2 pt-3 border-top border-subtle">
+                  <a href="https://github.com/GAGAN-SONAR/Full_Stack_Development_workshop" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-accent rounded-pill flex-grow-1">
+                    <i class="bi bi-github me-1"></i> GitHub
+                  </a>
+                  <button type="button" class="btn btn-sm btn-primary rounded-pill flex-grow-1 view-project-btn" data-project-id="workshop">
+                    <i class="bi bi-eye me-1"></i> Details
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2: This Personal Portfolio -->
+          <div class="col-md-6 col-lg-4 project-item reveal-up" data-category="frontend" style="--delay: 80ms;">
+            <article class="glass-card project-card h-100 d-flex flex-column">
+              <div class="project-thumb">
+                <img src="assets/images/project-portfolio.svg" alt="Personal Developer Portfolio preview" class="img-fluid" loading="lazy">
+                <span class="project-badge badge-live">Featured Build</span>
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <h3 class="h5 fw-bold mb-2">Personal Developer Portfolio</h3>
+                <p class="small text-muted-custom mb-3 flex-grow-1">
+                  A responsive, dark/light themed static portfolio built with semantic HTML5, custom CSS3 glassmorphism, Bootstrap 5, and Vanilla JS.
+                </p>
+                <div class="d-flex flex-wrap gap-1 mb-3">
+                  <span class="mini-tag">HTML5</span>
+                  <span class="mini-tag">CSS3</span>
+                  <span class="mini-tag">Bootstrap 5</span>
+                  <span class="mini-tag">Vanilla JS</span>
+                </div>
+                <div class="d-flex flex-wrap gap-2 pt-3 border-top border-subtle">
+                  <a href="https://github.com/GAGAN-SONAR" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-accent rounded-pill flex-grow-1">
+                    <i class="bi bi-github me-1"></i> Profile
+                  </a>
+                  <button type="button" class="btn btn-sm btn-primary rounded-pill flex-grow-1 view-project-btn" data-project-id="portfolio">
+                    <i class="bi bi-eye me-1"></i> Details
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3: Active Exploration / Upcoming Slot -->
+          <div class="col-md-12 col-lg-4 project-item reveal-up" data-category="in-progress fullstack" style="--delay: 160ms;">
+            <article class="glass-card project-card h-100 d-flex flex-column">
+              <div class="project-thumb">
+                <img src="assets/images/project-upcoming.svg" alt="Upcoming full-stack project in progress" class="img-fluid" loading="lazy">
+                <span class="project-badge badge-wip">In Progress</span>
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <h3 class="h5 fw-bold mb-2">Next Real-World Build</h3>
+                <p class="small text-muted-custom mb-3 flex-grow-1">
+                  Currently exploring new full-stack project ideas focused on practical problem-solving and upcoming hackathon challenges.
+                </p>
+                <div class="d-flex flex-wrap gap-1 mb-3">
+                  <span class="mini-tag">Java</span>
+                  <span class="mini-tag">Full-Stack</span>
+                  <span class="mini-tag">Placeholder Slot</span>
+                </div>
+                <div class="d-flex flex-wrap gap-2 pt-3 border-top border-subtle">
+                  <a href="https://github.com/GAGAN-SONAR" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-accent rounded-pill flex-grow-1">
+                    <i class="bi bi-github me-1"></i> Follow GitHub
+                  </a>
+                  <button type="button" class="btn btn-sm btn-primary rounded-pill flex-grow-1 view-project-btn" data-project-id="upcoming">
+                    <i class="bi bi-eye me-1"></i> Details
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIENCE & LEARNING JOURNEY SECTION -->
+    <section id="experience" class="section-pad">
+      <div class="container">
+        <div class="section-header text-center mx-auto reveal-up">
+          <span class="section-eyebrow">Experience &amp; Journey</span>
+          <h2 class="section-title">Learning by <span class="text-gradient">Building</span></h2>
+          <p class="section-subtitle">
+            My progression from first-year fundamentals to independent full-stack exploration and collaborative workshops.
+          </p>
+        </div>
+
+        <div class="timeline-wrapper mx-auto mt-5">
+          <div class="timeline-item reveal-up">
+            <div class="timeline-marker"><i class="bi bi-code-square"></i></div>
+            <div class="glass-card p-4">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                <h3 class="h5 fw-bold mb-0">Independent Full-Stack &amp; Coding Journey</h3>
+                <span class="timeline-date">2nd Year B.E. – Present</span>
+              </div>
+              <p class="small text-cyan fw-semibold mb-2">Self-Directed Developer Track &bull; R L Jalappa Institute of Technology</p>
+              <ul class="small text-muted-custom mb-0 ps-3">
+                <li>Started learning technical skills independently beyond academics during 2nd year of B.E.</li>
+                <li>Practicing Java basics, improving coding logic, and exploring Full-Stack Development concepts.</li>
+                <li>Building starter projects and preparing to collaborate in hackathons for practical experience.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-up" style="--delay: 100ms;">
+            <div class="timeline-marker"><i class="bi bi-laptop"></i></div>
+            <div class="glass-card p-4">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                <h3 class="h5 fw-bold mb-0">Full-Stack Development Workshop Participant</h3>
+                <span class="timeline-date">December 2026</span>
+              </div>
+              <p class="small text-cyan fw-semibold mb-2">3-Day Intensive Workshop &bull; Published on GitHub</p>
+              <ul class="small text-muted-custom mb-0 ps-3">
+                <li>Completed a 3-day Full-Stack Development workshop covering end-to-end web development basics.</li>
+                <li>Initialized and maintained the public repository <a href="https://github.com/GAGAN-SONAR/Full_Stack_Development_workshop" target="_blank" rel="noopener noreferrer" class="link-accent">Full_Stack_Development_workshop</a>.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-up" style="--delay: 180ms;">
+            <div class="timeline-marker marker-open"><i class="bi bi-briefcase"></i></div>
+            <div class="glass-card p-4 border-dashed">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                <h3 class="h5 fw-bold mb-0">Open to Internships &amp; Team Collaborations</h3>
+                <span class="timeline-date">Available</span>
+              </div>
+              <p class="small text-muted-custom mb-0">
+                Actively looking for beginner-friendly software engineering internships, startup collaborations, and hackathon teams where I can contribute, learn fast, and grow under experienced builders.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EDUCATION SECTION -->
+    <section id="education" class="section-pad">
+      <div class="container">
+        <div class="section-header text-center mx-auto reveal-up">
+          <span class="section-eyebrow">Education</span>
+          <h2 class="section-title">Academic <span class="text-gradient">Timeline</span></h2>
+          <p class="section-subtitle">
+            Formal education and foundational science studies in Karnataka, India.
+          </p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <div class="col-lg-4 reveal-up">
+            <article class="glass-card edu-card p-4 h-100">
+              <span class="edu-year">Sep 2024 – Jul 2028</span>
+              <h3 class="h5 fw-bold mt-2 mb-1">Bachelor of Engineering (B.E.)</h3>
+              <p class="text-cyan small fw-semibold mb-2">Computer Science</p>
+              <p class="small text-muted-custom mb-0">
+                <i class="bi bi-building me-1"></i> R L Jalappa Institute of Technology, Doddaballapur-561203
+              </p>
+            </article>
+          </div>
+
+          <div class="col-lg-4 reveal-up" style="--delay: 90ms;">
+            <article class="glass-card edu-card p-4 h-100">
+              <span class="edu-year">Jun 2022 – Mar 2024</span>
+              <h3 class="h5 fw-bold mt-2 mb-1">Pre-University Course (PUC)</h3>
+              <p class="text-cyan small fw-semibold mb-2">Science Stream</p>
+              <p class="small text-muted-custom mb-0">
+                <i class="bi bi-building me-1"></i> M.A. Tengalikar PU College
+              </p>
+            </article>
+          </div>
+
+          <div class="col-lg-4 reveal-up" style="--delay: 180ms;">
+            <article class="glass-card edu-card p-4 h-100">
+              <span class="edu-year">Jun 2020 – Mar 2022</span>
+              <h3 class="h5 fw-bold mt-2 mb-1">High School (Grades 8–10)</h3>
+              <p class="text-cyan small fw-semibold mb-2">Secondary Education</p>
+              <p class="small text-muted-custom mb-0">
+                <i class="bi bi-building me-1"></i> Rajiv Gandhi HS English
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATIONS & ACHIEVEMENTS SECTION -->
+    <section id="achievements" class="section-pad">
+      <div class="container">
+        <div class="section-header text-center mx-auto reveal-up">
+          <span class="section-eyebrow">Achievements &amp; Activities</span>
+          <h2 class="section-title">Beyond the <span class="text-gradient">Classroom</span></h2>
+          <p class="section-subtitle">
+            Verified accomplishments, workshops, and creative strengths that shape how I think and collaborate.
+          </p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <div class="col-md-6 col-lg-3 reveal-up">
+            <article class="glass-card achievement-card p-4 h-100">
+              <div class="icon-box icon-cyan mb-3"><i class="bi bi-trophy-fill"></i></div>
+              <h3 class="h6 fw-bold mb-2">2&times; School Chess Winner</h3>
+              <p class="small text-muted-custom mb-0">
+                Participated in several school-level chess competitions and won twice—building patience, foresight, and strategic problem-solving.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-3 reveal-up" style="--delay: 70ms;">
+            <article class="glass-card achievement-card p-4 h-100">
+              <div class="icon-box icon-blue mb-3"><i class="bi bi-patch-check-fill"></i></div>
+              <h3 class="h6 fw-bold mb-2">Full-Stack Workshop</h3>
+              <p class="small text-muted-custom mb-0">
+                Completed a 3-day Full-Stack Development workshop (Dec 2026) and documented the work publicly on GitHub.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-3 reveal-up" style="--delay: 140ms;">
+            <article class="glass-card achievement-card p-4 h-100">
+              <div class="icon-box icon-purple mb-3"><i class="bi bi-palette-fill"></i></div>
+              <h3 class="h6 fw-bold mb-2">Sketching &amp; Drawing</h3>
+              <p class="small text-muted-custom mb-0">
+                Lifelong creative practice in sketching and drawing that strengthens visual observation and UI design sense.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-3 reveal-up" style="--delay: 210ms;">
+            <article class="glass-card achievement-card p-4 h-100">
+              <div class="icon-box icon-cyan mb-3"><i class="bi bi-controller"></i></div>
+              <h3 class="h6 fw-bold mb-2">E-Sports &amp; Hackathons</h3>
+              <p class="small text-muted-custom mb-0">
+                Competitive Free Fire player focused on quick team coordination, now channeling that energy into upcoming hackathons.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. RESUME SECTION -->
+    <section id="resume" class="section-pad">
+      <div class="container">
+        <div class="glass-card resume-banner p-4 p-md-5 reveal-up">
+          <div class="row align-items-center gy-4">
+            <div class="col-lg-8">
+              <span class="section-eyebrow">Resume</span>
+              <h2 class="h3 fw-bold mb-2">Ready for a Closer Look?</h2>
+              <p class="text-muted-custom mb-0">
+                View my formatted, print-ready resume summarizing my Computer Science education, Java &amp; Full-Stack learning path, GitHub workshop, and verified background—or save it straight to PDF.
+              </p>
+            </div>
+            <div class="col-lg-4 text-lg-end d-flex flex-wrap gap-3 justify-content-lg-end">
+              <a href="assets/resume/resume.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-glow px-4 py-2.5 rounded-pill d-inline-flex align-items-center gap-2">
+                <i class="bi bi-file-earmark-text"></i>
+                <span>View &amp; Save PDF</span>
+              </a>
+              <a href="https://www.linkedin.com/in/gagan-g-sonar-3985bb451/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-accent px-4 py-2.5 rounded-pill d-inline-flex align-items-center gap-2">
+                <i class="bi bi-linkedin"></i>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT SECTION -->
+    <section id="contact" class="section-pad">
+      <div class="container">
+        <div class="section-header text-center mx-auto reveal-up">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">Let's Build <span class="text-gradient">Together</span></h2>
+          <p class="section-subtitle">
+            Have an internship opportunity, hackathon team invite, or project idea? Reach out directly.
+          </p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <div class="col-lg-5 reveal-up">
+            <div class="glass-card p-4 p-md-5 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="h4 fw-bold mb-3">Contact Details</h3>
+                <p class="small text-muted-custom mb-4">
+                  I'm always glad to connect with recruiters, fellow student developers, and startup builders.
+                </p>
+
+                <div class="d-flex flex-column gap-3">
+                  <div class="contact-item d-flex align-items-center gap-3">
+                    <div class="icon-box icon-cyan"><i class="bi bi-envelope-fill"></i></div>
+                    <div class="flex-grow-1 overflow-hidden">
+                      <span class="d-block small text-muted-custom">Email</span>
+                      <a href="mailto:gsonargagan@gmail.com" class="fw-semibold text-decoration-none link-main text-truncate d-block">gsonargagan@gmail.com</a>
+                    </div>
+                    <button type="button" class="btn btn-sm btn-icon" data-copy-email="gsonargagan@gmail.com" aria-label="Copy email address" title="Copy email">
+                      <i class="bi bi-clipboard"></i>
+                    </button>
+                  </div>
+
+                  <div class="contact-item d-flex align-items-center gap-3">
+                    <div class="icon-box icon-blue"><i class="bi bi-geo-alt-fill"></i></div>
+                    <div>
+                      <span class="d-block small text-muted-custom">Location</span>
+                      <span class="fw-semibold">Doddaballapur, Karnataka, India</span>
+                    </div>
+                  </div>
+
+                  <div class="contact-item d-flex align-items-center gap-3">
+                    <div class="icon-box icon-purple"><i class="bi bi-linkedin"></i></div>
+                    <div>
+                      <span class="d-block small text-muted-custom">LinkedIn</span>
+                      <a href="https://www.linkedin.com/in/gagan-g-sonar-3985bb451/" target="_blank" rel="noopener noreferrer" class="fw-semibold text-decoration-none link-main">gagan-g-sonar-3985bb451</a>
+                    </div>
+                  </div>
+
+                  <div class="contact-item d-flex align-items-center gap-3">
+                    <div class="icon-box icon-cyan"><i class="bi bi-github"></i></div>
+                    <div>
+                      <span class="d-block small text-muted-custom">GitHub</span>
+                      <a href="https://github.com/GAGAN-SONAR" target="_blank" rel="noopener noreferrer" class="fw-semibold text-decoration-none link-main">github.com/GAGAN-SONAR</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-4 pt-3 border-top border-subtle small text-muted-custom">
+                <i class="bi bi-check-circle-fill text-cyan me-1"></i>
+                Available for internships, hackathons &amp; collaborative learning projects.
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal-up" style="--delay: 120ms;">
+            <div class="glass-card p-4 p-md-5 h-100">
+              <h3 class="h4 fw-bold mb-3">Send a Message</h3>
+              <!-- Optional: Add your Formspree URL to data-formspree-endpoint below to submit without opening an email client -->
+              <form id="contactForm" class="needs-validation" data-formspree-endpoint="" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="senderName" class="form-label small fw-semibold">Your Name</label>
+                    <input type="text" class="form-control custom-input" id="senderName" name="name" placeholder="e.g., Rahul Sharma" required minlength="2">
+                    <div class="invalid-feedback">Please enter your name (at least 2 characters).</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="senderEmail" class="form-label small fw-semibold">Email Address</label>
+                    <input type="email" class="form-control custom-input" id="senderEmail" name="email" placeholder="you@example.com" required>
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="senderSubject" class="form-label small fw-semibold">Subject</label>
+                    <input type="text" class="form-control custom-input" id="senderSubject" name="subject" placeholder="Internship / Hackathon / Collaboration" required minlength="3">
+                    <div class="invalid-feedback">Please enter a short subject.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="senderMessage" class="form-label small fw-semibold">Message</label>
+                    <textarea class="form-control custom-input" id="senderMessage" name="message" rows="5" placeholder="Tell me about your idea, role, or opportunity..." required minlength="10"></textarea>
+                    <div class="invalid-feedback">Please write a message of at least 10 characters.</div>
+                  </div>
+
+                  <div class="col-12 d-flex flex-wrap align-items-center justify-content-between gap-3 pt-2">
+                    <button type="submit" class="btn btn-primary btn-glow px-4 py-2.5 rounded-pill d-inline-flex align-items-center gap-2" id="submitBtn">
+                      <i class="bi bi-send-fill"></i>
+                      <span>Send Message</span>
+                    </button>
+                    <span class="small text-muted-custom">Opens your email client cleanly if no form endpoint is configured.</span>
+                  </div>
+                </div>
+
+                <div id="formFeedback" class="alert mt-3 d-none" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="site-footer py-4">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+        <div class="d-flex align-items-center gap-2">
+          <span class="brand-mark brand-mark-sm" aria-hidden="true">GS</span>
+          <span class="small text-muted-custom">&copy; <span id="currentYear">2026</span> Gagan G Sonar. Built with HTML5, CSS3, Bootstrap 5 &amp; Vanilla JS.</span>
+        </div>
+
+        <ul class="nav small gap-2">
+          <li class="nav-item"><a href="#about" class="nav-link px-2 text-muted-custom">About</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link px-2 text-muted-custom">Skills</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link px-2 text-muted-custom">Projects</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link px-2 text-muted-custom">Contact</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2">
+          <a href="https://www.linkedin.com/in/gagan-g-sonar-3985bb451/" target="_blank" rel="noopener noreferrer" class="social-btn social-btn-sm" aria-label="LinkedIn">
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a href="https://github.com/GAGAN-SONAR" target="_blank" rel="noopener noreferrer" class="social-btn social-btn-sm" aria-label="GitHub">
+            <i class="bi bi-github"></i>
+          </a>
+          <a href="mailto:gsonargagan@gmail.com" class="social-btn social-btn-sm" aria-label="Email">
+            <i class="bi bi-envelope-fill"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top" title="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Project Details Modal -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content glass-modal">
+        <div class="modal-header border-subtle">
+          <h3 class="modal-title h5 fw-bold" id="projectModalLabel">Project Title</h3>
+          <button type="button" class="btn-close btn-close-custom" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <img id="modalProjectImage" src="" alt="" class="img-fluid rounded-3 mb-3 w-100 modal-preview-img">
+          <p id="modalProjectSummary" class="text-muted-custom mb-3"></p>
+          <div class="row g-3 mb-3">
+            <div class="col-md-6">
+              <div class="p-3 rounded-3 modal-detail-box h-100">
+                <h4 class="h6 fw-bold text-cyan mb-2">Problem &amp; Purpose</h4>
+                <p id="modalProjectProblem" class="small text-muted-custom mb-0"></p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-3 rounded-3 modal-detail-box h-100">
+                <h4 class="h6 fw-bold text-purple mb-2">Key Highlights</h4>
+                <ul id="modalProjectFeatures" class="small text-muted-custom mb-0 ps-3"></ul>
+              </div>
+            </div>
+          </div>
+          <div id="modalProjectTags" class="d-flex flex-wrap gap-2"></div>
+        </div>
+        <div class="modal-footer border-subtle">
+          <button type="button" class="btn btn-ghost rounded-pill px-3" data-bs-dismiss="modal">Close</button>
+          <a id="modalProjectLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary rounded-pill px-4">
+            <i class="bi bi-github me-1"></i> View Repository
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="copyToast" class="toast custom-toast align-items-center border-0" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body d-flex align-items-center gap-2">
+          <i class="bi bi-check-circle-fill text-cyan"></i>
+          <span id="toastMessage">Copied to clipboard!</span>
+        </div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <!-- Custom Portfolio Script -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

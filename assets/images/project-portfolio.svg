@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Personal Developer Portfolio Preview">
+  <defs>
+    <linearGradient id="pfBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#171230"/>
+    </linearGradient>
+    <linearGradient id="pfAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#pfBg)"/>
+  <circle cx="140" cy="80" r="150" fill="#8b5cf6" opacity="0.12"/>
+  <circle cx="520" cy="290" r="140" fill="#3b82f6" opacity="0.1"/>
+
+  <rect x="56" y="42" width="528" height="276" rx="16" fill="#0d1424" stroke="#1e293b" stroke-width="2"/>
+  <!-- Navbar bar -->
+  <rect x="82" y="64" width="476" height="28" rx="8" fill="#131e36"/>
+  <circle cx="102" cy="78" r="6" fill="url(#pfAccent)"/>
+  <rect x="370" y="74" width="40" height="8" rx="4" fill="#475569"/>
+  <rect x="422" y="74" width="40" height="8" rx="4" fill="#475569"/>
+  <rect x="474" y="74" width="60" height="8" rx="4" fill="#3b82f6"/>
+
+  <!-- Hero preview -->
+  <rect x="82" y="118" width="230" height="18" rx="9" fill="url(#pfAccent)"/>
+  <rect x="82" y="148" width="280" height="12" rx="6" fill="#e2e8f0" opacity="0.85"/>
+  <rect x="82" y="170" width="250" height="10" rx="5" fill="#475569"/>
+  <rect x="82" y="190" width="210" height="10" rx="5" fill="#475569"/>
+  <rect x="82" y="222" width="110" height="32" rx="8" fill="#3b82f6"/>
+  <rect x="204" y="222" width="110" height="32" rx="8" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+
+  <!-- Avatar card -->
+  <rect x="410" y="118" width="148" height="156" rx="18" fill="#111c33" stroke="#8b5cf6" stroke-opacity="0.5"/>
+  <circle cx="484" cy="178" r="36" fill="#1e293b" stroke="url(#pfAccent)" stroke-width="2"/>
+  <text x="484" y="187" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="22" font-weight="700" fill="#f8fafc">GS</text>
+  <rect x="438" y="232" width="92" height="10" rx="5" fill="#38bdf8" opacity="0.7"/>
+  <rect x="452" y="250" width="64" height="8" rx="4" fill="#64748b"/>
+</svg>
