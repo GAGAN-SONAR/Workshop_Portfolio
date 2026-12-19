@@ -36,3 +36,5 @@ portfolio-2/
 
 ## Deployment
 Host directly on **GitHub Pages**, **Netlify**, or any static web host by uploading the root folder (`index.html` + `assets/`).
+# Workshop_Portfolio
+In third day of workshop we started to built our portfolio and we done it 
